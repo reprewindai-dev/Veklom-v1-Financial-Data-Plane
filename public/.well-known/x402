@@ -1,0 +1,12 @@
+{
+  "entity": "Veklom",
+  "supported_protocols": ["x402"],
+  "payment_methods": [
+    {
+      "network": "base",
+      "asset": "USDC",
+      "address": "0x3a74772e925b54f7dad7fd95c9ba30825033f970",
+      "minimum_amount_usd": "0.50"
+    }
+  ]
+}

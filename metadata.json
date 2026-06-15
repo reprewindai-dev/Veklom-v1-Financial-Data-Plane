@@ -1,0 +1,6 @@
+{
+  "name": "Veklom v1 Financial Data Plane",
+  "description": "An interactive state-machine simulation dashboard and structured file explorer for the Veklom v1 hardened Income Orchestrator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
